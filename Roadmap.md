@@ -5,10 +5,10 @@
 - advanced configurations 
 
 ### Algorithms & Stats
-- Regression Performance: segments of underperformance
 - Anderson-Darling test for Data and Target Drift 
 - Barnard's exact test for Data and Target Drift 
 - Target Drift Analysis: add Kendall and Spearman correlation
+- [backlog] Regression Performance: segments of underperformance
 - [backlog] "Small Dataset" option for reports
 - [backlog] "Big Dataset" option for reports
 
@@ -37,13 +37,13 @@
 
 ### User Interface 
 - reduce HTML reports size (at least twice, better more)
-- UI configuration (color-schema change, etc)
-- color-blind mode for reports
+- [backlog] UI configuration (color-schema change, etc)
+- [backlog] color blind mode for reports
 - fix UI building issues
 
 ### [backlog] Run App
-- run evidently dashboards from terminal in a "service" mode
-- host it somewhere
+- [backlog] run evidently dashboards from terminal in a "service" mode
+- [backlog] host it somewhere
 
 ### Testing, CI/CD
 - python unit tests for analyzers
