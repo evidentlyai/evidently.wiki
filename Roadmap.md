@@ -14,6 +14,7 @@
 * Dashboards with alerts like ```DataDriftReport(alerts=True)```
 * Profiles with updated structure
 * Examples: profiles log in DB; profiles concatenation: Evidently Dashboard with trend analysis; profiles concatenation: External (Tableau-like) Dashboard with trend analysis
+
 20% resources – tool quality
 
 ### June
@@ -23,6 +24,7 @@
 * Updated Gitbook Documentation 
 * Example: Airflow integration with Evidently TestSuite 
 * Example: Grafana integration with Evidently TestSuite 
+
 evidently 0.2 public release
 
 ### July
@@ -34,6 +36,7 @@ evidently 0.2 public release
 * Suites Gallery
 * Evidently interface for multiple models (like $ run evidently)
 * Dashboards update: auto sampling and stuff
+
 etc
 
 <details>
