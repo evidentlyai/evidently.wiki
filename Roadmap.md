@@ -1,4 +1,44 @@
-## 2021
+## Summer 2022 
+### April
+* Updated & Freeze Grafana Example
+* Stattes library for Num and Cat features
+* TestSuites Architecture Drafted
+* TestSuites Draft with: JSON and HTML formats, default configuration (run test suit with no specification), alerts
+* Implemented TestSuite for DataDrift 
+* Designed API of the library (including potential plans for refactoring of Analyzers, Dashboards, Profile, Options and creation of new entities like TestSuited, Metric or Report)
+
+### May
+* TestSuites Alfa with manual configuration: users can specify alert conditions manually or read them from json config) 
+* TestSuites customisation: users can create custom suites from evidently or custom metrics
+* Fixed API 
+* Dashboards with alerts like ```DataDriftReport(alerts=True)```
+* Profiles with updated structure
+* Examples: profiles log in DB; profiles concatenation: Evidently Dashboard with trend analysis; profiles concatenation: External (Tableau-like) Dashboard with trend analysis
+20% resources – tool quality
+
+### June
+* TestSuites Beta with Reference-based configuration:users can specify alert conditions based on reference data
+* New API implemented (this basically means refactoring) evidently 0.2
+* Technical Documentation 
+* Updated Gitbook Documentation 
+* Example: Airflow integration with Evidently TestSuite 
+* Example: Grafana integration with Evidently TestSuite 
+evidently 0.2 public release
+
+### July
+* Test API, collect feedback
+
+**Checkpoint point of decision making**: 
+* TestSuites V2 (redesign)
+* Content for TestSuites 
+* Suites Gallery
+* Evidently interface for multiple models (like $ run evidently)
+* Dashboards update: auto sampling and stuff
+etc
+
+<details>
+  <summary>Winter 2021</summary>
+
 ### Reports
 - Dataset Profiling
 - [backlog] Historical Drift
@@ -57,3 +97,4 @@
 - Contributor's guide
 - Release notes
 - Good first issues, issue templates
+</details>
