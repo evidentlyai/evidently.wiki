@@ -28,7 +28,7 @@ evidently 0.2 public release
 ### July
 * Test API, collect feedback
 
-**Checkpoint point of decision making**: 
+**Checkpoint for decision making**: 
 * TestSuites V2 (redesign)
 * Content for TestSuites 
 * Suites Gallery
