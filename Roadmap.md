@@ -1,9 +1,9 @@
 ## Summer 2022 
 ### April
 * Updated & Freeze Grafana Example
-* Stattes library for Num and Cat features
+* Stattest library for Num and Cat features
 * TestSuites Architecture Drafted
-* TestSuites Draft with: JSON and HTML formats, default configuration (run test suit with no specification), alerts
+* TestSuites Draft with: JSON and HTML formats, default configuration (run test suites with no specification), alerts
 * Implemented TestSuite for DataDrift 
 * Designed API of the library (including potential plans for refactoring of Analyzers, Dashboards, Profile, Options and creation of new entities like TestSuited, Metric or Report)
 
