@@ -8,17 +8,20 @@
 * Designed API of the library (including potential plans for refactoring of Analyzers, Dashboards, Profile, Options and creation of new entities like TestSuited, Metric or Report)
 
 ### May
-* TestSuites Alfa with manual configuration: users can specify alert conditions manually or read them from json config) 
-* TestSuites customisation: users can create custom suites from evidently or custom metrics
+* TestSuites Alfa with manual configuration: users can specify alert conditions manually or read them from json config 
+* TestSuites customisation: users can create custom suites from metrics implemented in evidently or custom implemented ones
 * Fixed API 
-* Dashboards with alerts like ```DataDriftReport(alerts=True)```
-* Profiles with updated structure
-* Examples: profiles log in DB; profiles concatenation: Evidently Dashboard with trend analysis; profiles concatenation: External (Tableau-like) Dashboard with trend analysis
+* "Alert On" mode for Dashboards. ```Dashboard(tabs=[DataDriftReport(alerts=True)])```
+* Profiles with updated structure (json output)
+* Examples: 
+  * profiles log in DB; 
+  * profiles concatenation: Evidently Dashboard with trend analysis; 
+  * profiles concatenation: External (Tableau-like) Dashboard with trend analysis
 
-20% resources – tool quality
+note: 20% resources – tool quality
 
 ### June
-* TestSuites Beta with Reference-based configuration:users can specify alert conditions based on reference data
+* TestSuites Beta with Reference-based configuration: users can specify alert conditions based on reference data
 * New API implemented (this basically means refactoring) evidently 0.2
 * Technical Documentation 
 * Updated Gitbook Documentation 
@@ -30,14 +33,16 @@ evidently 0.2 public release
 ### July
 * Test API, collect feedback
 
-**Checkpoint for decision making**: 
-* TestSuites V2 (redesign)
-* Content for TestSuites 
-* Suites Gallery
-* Evidently interface for multiple models (like $ run evidently)
-* Dashboards update: auto sampling and stuff
+**Checkpoint for decision making**
 
-etc
+**Possible Directions**
+* TestSuites redesign
+* Suites Gallery
+* Evidently service for multiple models and profiles visualisation in time (like $ run evidently)
+
+
+
+***
 
 <details>
   <summary>Winter 2021</summary>
