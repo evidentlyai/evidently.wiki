@@ -120,6 +120,7 @@ You need to prepare the datasets to compare and:
 
 Here is a usage example:
 
+```python
 from evidently.options import DataDriftOptions
  
 stat_test_option = DataDriftOptions(all_features_stattest='YOUR_TEST')
@@ -131,5 +132,6 @@ suite = TestSuite(tests=[
 suite.run(reference_data=ref, current_data=curr, 
 column_mapping=ColumnMapping(target='target', prediction='preds'))
 suite
+```
 
-You can set whether your new stattest applies to the for features and/or model output in DataDriftOptions:
+You can set whether your new `stattest` applies to the for features and/or model output in `DataDriftOptions`:
