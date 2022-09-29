@@ -31,7 +31,7 @@ In addition, during Hacktobfest, we invite you to make a specific type of contri
 
 If you want to know more about approaches to data drift detection, here is a [blog post](https://evidentlyai.com/blog/data-drift-detection-large-datasets).
 
-**Why is this useful? **
+**Why is this useful?**
 
 Right now, users can:
 * use the default Evidently [drift detection algorithm](https://docs.evidentlyai.com/reference/data-drift-algorithm)
@@ -40,11 +40,11 @@ Right now, users can:
 
 Some users rely on custom tests as they have their own preferences or want to use a test they are familiar with. Adding more drift methods to the “library of statistical tests” will give users more options to choose from. This will reduce the need for custom implementations.
 
-**Which drift detection methods are already there? **
+**Which drift detection methods are already there?**
 
 You can see it [here in the code](https://github.com/evidentlyai/evidently/tree/4e4637d361d11354d26f361a07e1c5a847bbfc74/src/evidently/calculations/stattests). 
 
-**Which drift detection methods should I contribute? **
+**Which drift detection methods should I contribute?**
 
 We added several ideas to the [issues](https://github.com/evidentlyai/evidently/issues). They are labeled as hacktoberfest, or good first issue.
 
@@ -52,7 +52,6 @@ You are welcome to propose your ideas, too. Is there a popular metric we overloo
 
 # Instructions to add the new data drift metric
 
-For general instructions (e.g., how to clone the repository), head to the Contribution guide. 
+For general instructions (e.g., how to clone the repository), head to the [Contribution Guide](https://github.com/evidentlyai/evidently/blob/main/CONTRIBUTING.md). 
 
 Once you have chosen the drift method you want to implement, take the following steps.  
-
