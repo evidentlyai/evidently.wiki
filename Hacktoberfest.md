@@ -162,7 +162,7 @@ We monitor all contributions and will try to review yours in a few days.
 
 # Don’t forget to sign up for Hacktoberfest!
 
-Hacktoberfest is an independent event happening every year. If you register and complete the requirements of 4 accepted pull requests among the first 40000 participants. Read more [here](https://hacktoberfest.com/participation/). 
+Hacktoberfest is an independent event happening every year. If you register and complete the requirements of 4 accepted pull requests among the first 40000 participants, you can get a prize. Read more [here](https://hacktoberfest.com/participation/). 
 
 Accepted contributions to Evidently will count towards your hacktoberfest PRs. 
 
