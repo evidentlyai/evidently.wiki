@@ -6,7 +6,7 @@ This page describes how you can contribute during Hacktoberfest (and beyond!).
 
 # If you are new to Evidently
 
-![evidently reports](https://github.com/evidentlyai/evidently/blob/main/docs/images/evidently_reports_main-min.png)
+![evidently reports](https://github.com/evidentlyai/evidently/blob/main/docs/images/add_drift_metrics-min.png)
 
 Evidently is an open-source Python library for data scientists and ML engineers. It helps evaluate, test, and monitor the performance of ML models from validation to production.
 
