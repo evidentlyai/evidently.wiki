@@ -36,7 +36,7 @@ If you want to know more about approaches to data drift detection, here is a [bl
 Right now, users can:
 * use the default Evidently [drift detection algorithm](https://docs.evidentlyai.com/reference/data-drift-algorithm)
 * choose a test from [those available in the library](https://docs.evidentlyai.com/user-guide/customization/options-for-statistical-tests#available-stattest-functions) and pass it as an option 
-* add a custom test by writing a different metric from scratch or re-using implementations from libraries like SciPy and NumPy. 
+* add a custom test by writing it from scratch or re-using implementations from libraries like SciPy and NumPy. 
 
 Some users rely on custom tests as they have their own preferences or want to use a test they are familiar with. Adding more drift methods to the “library of statistical tests” will give users more options to choose from. This will reduce the need for custom implementations.
 
@@ -134,4 +134,45 @@ column_mapping=ColumnMapping(target='target', prediction='preds'))
 suite
 ```
 
-You can set whether your new `stattest` applies to the for features and/or model output in `DataDriftOptions`:
+You can set whether your new `stattest` applies to the for features and/or model output in `DataDriftOptions.`
+
+An end-to-end example of how to use DataDriftOptions is coming soon!
+
+## Step 6: Update documentation
+
+Almost there!
+
+Now, it’s time to tell the users that we have a new drift detection option! This is the page in the documentation that lists available drift methods. Add yours here: 
+https://github.com/evidentlyai/evidently/blob/main/docs/book/customization/options-for-statistical-tests.md 
+
+## Step 7: Create an example (optional)
+You can create an example Jupyter notebook, which shows how to call the Evidently data drift test suite with a newly added drift detection method set as an option.  
+
+(We will link to a single example notebook to edit. Coming up soon!)
+
+## Step 8: Send the pull request 
+
+Send us a PR using the [Contribution Guide](https://github.com/evidentlyai/evidently/blob/main/CONTRIBUTING.md). If you feel like it, you can send 4 separate PRs:
+* Implementation of the new drift detection method 
+* Implementation of the related software tests
+* Documentation update
+* Example update 
+
+We monitor all contributions and will try to review yours in a few days.
+
+# Don’t forget to sign up for Hacktoberfest!
+
+Hacktoberfest is an independent event happening every year. If you register and complete the requirements of 4 accepted pull requests among the first 40000 participants. Read more [here](https://hacktoberfest.com/participation/). 
+
+Accepted contributions to Evidently will count towards your hacktoberfest PRs. 
+
+# Need help?
+Join the Evidently Discord community: https://discord.com/invite/xZjKRaNp8b and ask questions in the #evidently-hacktoberfest channel! 
+
+We will also have a Community Call on October 13. Sign up here to join: https://lu.ma/mvxmbhj6 
+
+We might have other events or additions. Leave your email to receive them: https://www.evidentlyai.com/hacktoberfest-2022 
+  
+# Want to share what you did?
+
+If you want to share your contributions with the community, feel free to post on Twitter or other social media with the hashtags #DSHacktoberfest and #EvidentlyHacktoberfest
