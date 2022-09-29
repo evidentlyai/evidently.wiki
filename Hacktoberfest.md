@@ -1,3 +1,5 @@
+# Evidently Hacktoberfest 2022
+
 Thanks for your interest in contributing to Evidently!
 
 This page describes how you can contribute during Hacktoberfest (and beyond!).
@@ -21,4 +23,36 @@ We welcome all improvements or fixes, even the tiny ones, and non-code contribut
 In addition, during Hacktobfest, we invite you to make a specific type of contribution: help us add new statistical tests and metrics to detect data drift.
 
 ![add new drift metric](https://github.com/elenasamuylova/evidently-misc/blob/main/img/add_drift_metrics-min.png)
+
+**Here is what it means:**
+* Evidently helps users detect data drift (to check if the distributions of the input feature remain similar) and prediction drift (to detect when model outputs change). 
+* To do this, you typically need to run a statistical test (like Kolmogorov–Smirnov) or calculate statistical distance using a metric like Wasserstein distance. Evidently already has implementations of several tests and metrics inside the library. 
+* We invite you to add more metrics and tests as available drift detection methods. 
+
+If you want to know more about approaches to data drift detection, here is a [blog post](https://evidentlyai.com/blog/data-drift-detection-large-datasets).
+
+**Why is this useful? **
+
+Right now, users can:
+* use the default Evidently [drift detection algorithm](https://docs.evidentlyai.com/reference/data-drift-algorithm)
+* choose a test from [those available in the library](https://docs.evidentlyai.com/user-guide/customization/options-for-statistical-tests#available-stattest-functions) and pass it as an option 
+* add a custom test by writing a different metric from scratch or re-using implementations from libraries like SciPy and NumPy. 
+
+Some users rely on custom tests as they have their own preferences or want to use a test they are familiar with. Adding more drift methods to the “library of statistical tests” will give users more options to choose from. This will reduce the need for custom implementations.
+
+**Which drift detection methods are already there? **
+
+You can see it [here in the code](https://github.com/evidentlyai/evidently/tree/4e4637d361d11354d26f361a07e1c5a847bbfc74/src/evidently/calculations/stattests). 
+
+**Which drift detection methods should I contribute? **
+
+We added several ideas to the [issues](https://github.com/evidentlyai/evidently/issues). They are labeled as hacktoberfest, or good first issue.
+
+You are welcome to propose your ideas, too. Is there a popular metric we overlooked? Is there something you are using in your work to detect drift? Open an issue to let us know that you want to add a different metric and started working on it!
+
+# Instructions to add the new data drift metric
+
+For general instructions (e.g., how to clone the repository), head to the Contribution guide. 
+
+Once you have chosen the drift method you want to implement, take the following steps.  
 
