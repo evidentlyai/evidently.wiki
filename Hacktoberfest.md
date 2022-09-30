@@ -25,7 +25,7 @@ In addition, during Hacktobfest, we invite you to make a specific type of contri
 ![add new drift metric](https://github.com/evidentlyai/evidently/blob/main/docs/images/add_drift_metrics-min.png)
 
 **Here is what it means:**
-* Evidently helps users detect data drift (to check if the distributions of the input feature remain similar) and prediction drift (to detect when model outputs change). 
+* Evidently helps users detect data drift (to check if the distributions of the input features remain similar) and prediction drift (to detect when model outputs change). 
 * To do this, you typically need to run a statistical test (like Kolmogorov–Smirnov) or calculate statistical distance using a metric like Wasserstein distance. Evidently already has implementations of several tests and metrics inside the library. 
 * We invite you to add more metrics and tests as available drift detection methods. 
 
