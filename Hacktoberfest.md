@@ -109,7 +109,7 @@ You need to add checks like:
 You can see the existing software tests here: https://github.com/evidentlyai/evidently/blob/main/tests/stattests/test_stattests.py
 If you have any questions about implementing the tests, reach out!
  
-## Step 5: Apple your new drift detection method
+## Step 5: Apply your new drift detection method
 
 Let's check how your new drift detection method works in practice. Evidently has several interfaces that rely on this method. We suggest creating a test suite. 
 
