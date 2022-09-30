@@ -70,7 +70,7 @@ It requires the following:
 * `name` - this is how users will call the new method in the code; make it short and clear
 * `display_name` - this name will appear in the visual report; make sure it is complete and looks nice on a dashboard 
 * `func` - the name of the function that performs the calculations
-* allowed_feature_types - list here the feature types your new `stattest` is suitable for. It can be `num` (numerical) and/or `cat `(categorical).
+* `allowed_feature_types` - list here the feature types your new `stattest` is suitable for. It can be `num` (numerical) and/or `cat `(categorical).
 
 The last part is important, as not all statistical tests and metrics are suitable for both numerical and categorical features. You should specify it correctly. This way, if the user tries to apply the test to the non-suitable feature type, Evidently will return an error. 
 
