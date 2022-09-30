@@ -46,7 +46,7 @@ You can see it [here in the code](https://github.com/evidentlyai/evidently/tree/
 
 ### **Which drift detection methods should I contribute?**
 
-We added several ideas to the [issues](https://github.com/evidentlyai/evidently/issues). They are labeled as hacktoberfest, or good first issue.
+We added several ideas to the [issues](https://github.com/evidentlyai/evidently/issues). They are labeled as **hacktoberfest**, or **good first issue**.
 
 You are welcome to propose your ideas, too. Is there a popular metric we overlooked? Is there something you are using in your work to detect drift? Open an issue to let us know that you want to add a different metric and started working on it!
 
