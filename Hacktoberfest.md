@@ -6,7 +6,7 @@ This page describes how you can contribute during Hacktoberfest (and beyond!).
 
 # If you are new to Evidently
 
-![evidently reports](https://github.com/evidentlyai/evidently/blob/main/docs/images/add_drift_metrics-min.png)
+![evidently reports](https://github.com/evidentlyai/evidently/blob/main/docs/images/evidently_4_reports_preview_small.png)
 
 Evidently is an open-source Python library for data scientists and ML engineers. It helps evaluate, test, and monitor the performance of ML models from validation to production.
 
@@ -22,7 +22,7 @@ We welcome all improvements or fixes, even the tiny ones, and non-code contribut
  
 In addition, during Hacktobfest, we invite you to make a specific type of contribution: help us add new statistical tests and metrics to detect data drift.
 
-![add new drift metric](https://github.com/elenasamuylova/evidently-misc/blob/main/img/add_drift_metrics-min.png)
+![add new drift metric](https://github.com/evidentlyai/evidently/blob/main/docs/images/add_drift_metrics-min.png)
 
 **Here is what it means:**
 * Evidently helps users detect data drift (to check if the distributions of the input feature remain similar) and prediction drift (to detect when model outputs change). 
