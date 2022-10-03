@@ -50,6 +50,8 @@ We added several ideas to the [issues](https://github.com/evidentlyai/evidently/
 
 You are welcome to propose your ideas, too. Is there a popular metric we overlooked? Is there something you are using in your work to detect drift? Open an issue to let us know that you want to add a different metric and started working on it!
 
+If you pick an existing issue, we encourage you to post that you started working on it. However, we will not formally "reserve" or "assign" issues and will review pull-requests on a first-come basis.
+
 # Instructions to add the new data drift method
 
 For general instructions (e.g., how to clone the repository), head to the [Contribution Guide](https://github.com/evidentlyai/evidently/blob/main/CONTRIBUTING.md). 
