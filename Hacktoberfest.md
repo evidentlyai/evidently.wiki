@@ -20,7 +20,7 @@ There are different ways how you can contribute to Evidently. You can read our [
 
 We welcome all improvements or fixes, even the tiny ones, and non-code contributions. Do you see a typo in the documentation? Don’t be shy, and send us a pull request. No contribution is too small!
  
-In addition, during Hacktobfest, we invite you to make a specific type of contribution: help us add new statistical tests and metrics to detect data drift.
+In addition, during Hacktoberfest, we invite you to make a specific type of contribution: help us add new statistical tests and metrics to detect data drift.
 
 ![add new drift metric](https://github.com/evidentlyai/evidently/blob/main/docs/images/add_drift_metrics-min.png)
 
@@ -168,7 +168,7 @@ Note that we will not merge contributions that do not include the software tests
 
 Hacktoberfest is an independent event happening every year. If you register and complete the requirements of 4 accepted pull requests among the first 40000 participants, you can get a prize. Read more [here](https://hacktoberfest.com/participation/). 
 
-Accepted contributions to Evidently will count towards your hacktoberfest PRs. 
+Accepted contributions to Evidently will count towards your Hacktoberfest PRs. 
 
 # Need help?
 Join the Evidently Discord community: https://discord.com/invite/xZjKRaNp8b and ask questions in the #evidently-hacktoberfest channel! 
