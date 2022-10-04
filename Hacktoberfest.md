@@ -162,6 +162,8 @@ Send us a PR using the [Contribution Guide](https://github.com/evidentlyai/evide
 
 We monitor all contributions and will try to review yours in a few days.
 
+Note that we will not merge contributions that do not include the software tests to the implemented drift detection methods (but we are happy to review the method implementation before you write the tests).
+
 # Don’t forget to sign up for Hacktoberfest!
 
 Hacktoberfest is an independent event happening every year. If you register and complete the requirements of 4 accepted pull requests among the first 40000 participants, you can get a prize. Read more [here](https://hacktoberfest.com/participation/). 
