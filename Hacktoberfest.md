@@ -138,7 +138,7 @@ suite
 
 You can set whether your new `stattest` applies to the for features and/or model output in `DataDriftOptions.`
 
-An end-to-end example of how to use DataDriftOptions is coming soon!
+Here is an end-to-end example of how to use DataDriftOptions: https://github.com/evidentlyai/evidently/blob/main/examples/how_to_questions/how_to_specify_stattest_for_a_testsuite.ipynb
 
 ## Step 6: Update documentation
 
@@ -150,7 +150,7 @@ https://github.com/evidentlyai/evidently/blob/main/docs/book/customization/optio
 ## Step 7: Create an example (optional)
 You can create an example Jupyter notebook, which shows how to call the Evidently data drift test suite with a newly added drift detection method set as an option.  
 
-(We will link to a single example notebook to edit. Coming up soon!)
+Here is an example notebook where you can add your new method: https://github.com/evidentlyai/evidently/blob/main/examples/how_to_questions/how_to_specify_stattest_for_a_testsuite.ipynb
 
 ## Step 8: Send the pull request 
 
@@ -168,7 +168,7 @@ Note that we will not merge contributions that do not include the software tests
 
 Hacktoberfest is an independent event happening every year. If you register and complete the requirements of 4 accepted pull requests among the first 40000 participants, you can get a prize. Read more [here](https://hacktoberfest.com/participation/). 
 
-Accepted contributions to Evidently will count towards your Hacktoberfest PRs. 
+Accepted contributions to Evidently will count toward your Hacktoberfest PRs. 
 
 # Need help?
 Join the Evidently Discord community: https://discord.com/invite/xZjKRaNp8b and ask questions in the #evidently-hacktoberfest channel! 
