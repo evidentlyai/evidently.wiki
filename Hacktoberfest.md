@@ -91,9 +91,12 @@ It should return:
 * `drift_detected: bool` - the drift detection result (detected / not detected)
 Don’t forget about the docstrings! We use [Google style](https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings) annotation. 
 
-Finally, add this line to register the new test:
+Finally, add this line to register the new data drift methods:
 
 `register_stattest(ks_stat_test)`
+
+Now, you have created the new method. To import it, add the function import to `init` file: 
+https://github.com/evidentlyai/evidently/tree/main/src/evidently/calculations/stattests/__init__.py`
 
 You can take one of the tests available in the library as an example:
 https://github.com/evidentlyai/evidently/blob/main/src/evidently/calculations/stattests/ks_stattest.py
