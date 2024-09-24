@@ -1,4 +1,4 @@
-# Evidently Hacktoberfest 2024
+# Evidently at Hacktoberfest 2024
 
 Thanks for your interest in contributing to `Evidently`! This page outlines how you can contribute to Evidently during Hacktoberfest (and beyond!).
 
