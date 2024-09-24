@@ -69,7 +69,7 @@ These features are all built into the open-source Evidently library: you can use
 ## Available Descriptors
 
 You can see the full list of available Descriptors in the Evidently documentation:  
-[Available Descriptors](https://docs.evidentlyai.com/reference/all-metrics#descriptors-text-stats)
+[Available Descriptors](https://docs.evidentlyai.com/reference/all-metrics#text-evals-1)
 
 You can also easily implement custom Descriptors:
 - [How to Create Custom Python Descriptors](https://docs.evidentlyai.com/user-guide/customization/add-custom-descriptor)
