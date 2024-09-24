@@ -105,14 +105,14 @@ Here’s a step-by-step guide to help you add a new Descriptor.
 3. **Create a Descriptor**. Implement the Descriptor you’ve chosen. You can work with deterministic, ML-based, or LLM-based descriptors. Take a look at [existing descriptors](https://github.com/evidentlyai/evidently/tree/main/src/evidently/descriptors) for inspiration on implementation. Note that we prioritize implementations that **do not introduce new dependencies** to the Evidently library. If your implementation requires a new dependency, [open an issue first](https://github.com/evidentlyai/evidently/issues/new) for discussion.
 4. **Test your descriptor**. Test it locally to ensure it works with different types of text data. Implement software tests that you can include in the contribution to allow testing of the new functionality. 
 5. **Submit a Pull Request**. Once you’ve tested your descriptor and added tests, ssubmit your PR following the contribution guidelines. Then, wait for the review and approval process.
-6. **Update documentation**. Once your descriptor is approved, add it to the [list of all descriptors](https://docs.evidentlyai.com/reference/all-metrics#text-evals-1) on the documentation page.
+6. **Update documentation**. Once your descriptor is approved, add it to the list of all descriptors under Text Evals heading on [the documentation page.](https://docs.evidentlyai.com/reference/all-metrics#text-evals-1).
 
-### Need Help?
+### Need help?
 
 If you have any questions or need support, join the **Evidently community** on [Discord](https://discord.com/invite/xZjKRaNp8b). You can ask questions and get help from other contributors and maintainers.  
+
 We’ll also be hosting a **Community Call** on October 3 to show an example implementation of the new descriptor. You can sign up to join [here](https://lu.ma/34qzwn2y).
 
-### Want to Share Your Work?
+### Want to share your work?
 
-Feel free to share your contributions on Twitter or other social media using the hashtags **#DSHacktoberfest** and **#EvidentlyHacktoberfest**!
-
+Feel free to share your contributions on Twitter or other social media using the hashtags **#Hacktoberfest** and **#EvidentlyHacktoberfest**!
