@@ -69,11 +69,11 @@ These features are all built into the open-source Evidently library: you can use
 ## Available Descriptors
 
 You can see the full list of available Descriptors in the Evidently documentation:  
-[Available Descriptors](https://evidentlyai.com/docs/descriptors)
+[Available Descriptors](https://docs.evidentlyai.com/reference/all-metrics#descriptors-text-stats)
 
 You can also easily implement custom Descriptors:
-- [How to Create Custom Python Descriptors](https://evidentlyai.com/docs/custom-descriptors)
-- [How to Create LLM-based Descriptors (LLM Judges)](https://evidentlyai.com/docs/llm-descriptors)
+- [How to Create Custom Python Descriptors](https://docs.evidentlyai.com/user-guide/customization/add-custom-descriptor)
+- [How to Create LLM-based Descriptors (LLM Judges)](https://docs.evidentlyai.com/user-guide/customization/llm_as_a_judge)
 
 ## How to Contribute
 
