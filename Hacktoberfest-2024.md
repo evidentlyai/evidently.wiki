@@ -96,9 +96,6 @@ So if you want to suggest a new LLM-based descriptor, please open an issue first
 
 ### Instructions on how to add a new descriptor
 
-For general instructions, like how to clone the repository, check out our Contribution Guide.  
-Here’s a step-by-step guide to help you add a new Descriptor.
-
 For general instructions, like how to clone the repository, check out our [Contribution Guide](https://github.com/evidentlyai/evidently/blob/main/CONTRIBUTING.md).
 
 Here’s a step-by-step guide to help you add a new Descriptor.
