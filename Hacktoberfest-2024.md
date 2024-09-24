@@ -104,8 +104,8 @@ Here’s a step-by-step guide to help you add a new Descriptor.
 2. **Fork the repository**. Fork the [Evidently GitHub repository](https://github.com/evidentlyai/evidently) to your account to start working on the implementation.
 3. **Create a Descriptor**. Implement the Descriptor you’ve chosen. You can work with deterministic, ML-based, or LLM-based descriptors. Take a look at [existing descriptors](https://github.com/evidentlyai/evidently/tree/main/src/evidently/descriptors) for inspiration on implementation. Note that we prioritize implementations that **do not introduce new dependencies** to the Evidently library. If your implementation requires a new dependency, [open an issue first](https://github.com/evidentlyai/evidently/issues/new) for discussion.
 4. **Test your descriptor**. Test it locally to ensure it works with different types of text data. Implement software tests that you can include in the contribution to allow testing of the new functionality. 
-5. **Submit a Pull Request**. Once you’ve tested your descriptor and added tests, ssubmit your PR following the contribution guidelines. Then, wait for the review and approval process.
-6. **Update documentation**. Once your descriptor is approved, add it to the list of all descriptors under Text Evals heading on [the documentation page.](https://docs.evidentlyai.com/reference/all-metrics#text-evals-1).
+5. **Submit a Pull Request**. Once you’ve tested your descriptor and added tests, submit your PR following the contribution guidelines. Then, wait for the review and approval process.
+6. **Update documentation**. Once your descriptor is approved, add it to the list of all descriptors under Text Evals heading on [the documentation page.](https://docs.evidentlyai.com/reference/all-metrics#text-evals-1)
 
 ### Need help?
 
