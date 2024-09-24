@@ -89,7 +89,7 @@ During Hacktoberfest, we invite you to contribute the new Descriptors. Here’s 
 - **LLM-based descriptors**: You can also suggest new descriptors that use large language models as evaluators: for example, to evaluate Verbosity (`VerbosityLLMEval`) or Coherence (`CoherenceLLMEval`).
 
 But, there are a few things to keep in mind:
-- We’re already working on several RAG-based descriptors (like factuality, faithfulness, answer completeness, and context relevance) and conversation-level metrics (like chat success and chat sentiment). We won’t accept contributions for these specific metrics at the moment to avoid overlap.
+- We’re already working on several RAG-focused descriptors (like factuality, faithfulness, answer completeness, and context relevance) and conversation-level metrics (like chat success and chat sentiment). We won’t accept contributions for these specific metrics at the moment to avoid overlap.
 - The key to contributing an LLM-based descriptor isn’t just coming up with the prompt. You’ll need to provide a diverse, representative dataset of at least 200 examples, including 50 examples of a “negative” class, to evaluate the quality of LLM-powered descriptors. This dataset can be a mix of synthetic data you created yourself and public data, as long as it’s relevant to the task and available for use (including commercial use under permissive license like MIT or Apache 2.0 or released in public domain).
 
 So if you want to suggest a new LLM-based descriptor, please open an issue first with your proposal. We will only accept contributions of new prompt-based descriptors together with an evaluation dataset.
