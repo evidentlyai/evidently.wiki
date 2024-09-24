@@ -31,7 +31,7 @@ You can look for open issues in the repository that are labeled `hacktoberfest` 
 
 In this guide, we explain more about adding LLM evals.
 
-## How LLM Evaluations Work in Evidently
+## How LLM evaluations work in Evidently
 
 Evidently provides various evaluation methods for tabular data, ML models, and LLMs. When working with text data, we use **Descriptors** to evaluate specific text properties.
 
@@ -75,7 +75,7 @@ You can also easily implement custom Descriptors:
 - [How to Create Custom Python Descriptors](https://docs.evidentlyai.com/user-guide/customization/add-custom-descriptor)
 - [How to Create LLM-based Descriptors (LLM Judges)](https://docs.evidentlyai.com/user-guide/customization/llm_as_a_judge)
 
-## How to Contribute
+## How to contribute
 
 While you can always implement your custom Descriptors, many checks are repeatable across use cases. It makes sense to package them into built-in Descriptors, making them easier for others to reuse.
 
