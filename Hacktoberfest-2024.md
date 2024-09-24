@@ -81,7 +81,7 @@ While you can always implement your custom Descriptors, many checks are repeatab
 
 During Hacktoberfest, we invite you to contribute the new Descriptors. Here’s how you can get started:
 
-- **Pick an existing Issue**: We’ve already posted several ideas in our GitHub Issues section: [Hacktoberfest Issues on GitHub](https://github.com/evidentlyai/evidently/labels/hacktoberfest)
+- **Pick an existing Issue**: We’ve already posted several ideas in our GitHub Issues section: [Hacktoberfest Issues](https://github.com/evidentlyai/evidently/labels/hacktoberfest)
 - **Propose your own Idea**: If you’ve got an idea for a new Descriptor, open a GitHub issue and let us know! We’ll review your idea to make sure it doesn’t overlap with existing contributions and that it fits within the scope of the library.
 
 ### Types of descriptor to add
