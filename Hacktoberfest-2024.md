@@ -82,7 +82,7 @@ While you can always implement your custom Descriptors, many checks are repeatab
 During Hacktoberfest, we invite you to contribute the new Descriptors. Here’s how you can get started:
 
 - **Pick an existing Issue**: We’ve already posted several ideas: [Hacktoberfest Issues](https://github.com/evidentlyai/evidently/labels/hacktoberfest)
-- **Propose your own Idea**: If you’ve got an idea for a new Descriptor, open a new GitHub issue and let us know! We’ll review your idea to make sure it doesn’t overlap with existing contributions and that it fits within the scope of the library.
+- **Propose your own Idea**: If you’ve got an idea for a new Descriptor, open a new GitHub issue and let us know! We’ll review it to make sure it doesn’t overlap with existing contributions and that it fits within the scope of the library.
 
 ### Types of descriptor to add
 - **Rule-based descriptors**: Most of the examples you’ll see are rule-based. You’ll write custom code to handle specific behaviors, often using something like regular expressions to catch patterns in the text.
