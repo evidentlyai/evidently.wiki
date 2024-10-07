@@ -111,7 +111,7 @@ Here’s a step-by-step guide to help you add a new Descriptor.
 
 If you have any questions or need support, join the **Evidently community** on [Discord](https://discord.com/invite/xZjKRaNp8b). You can ask questions and get help from other contributors and maintainers.  
 
-We’ll also be hosting a **Community Call** on October 3 to show an example implementation of the new descriptor. You can sign up to join [here](https://lu.ma/34qzwn2y).
+We hosted a **Community Call** on October 3 to show an example implementation of the new descriptor. You can check the video recording [here](https://youtu.be/9k3riD-34iY).
 
 ### Want to share your work?
 
